@@ -63,7 +63,7 @@ console.log(words4);
 
 
 
-
+//HOISTING:
 // console.log(word);
 // // console.log(letter);
 // // console.log(age);
